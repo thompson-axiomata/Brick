@@ -1,6 +1,8 @@
 ## Brick Schema · Independent study guide
 
-[Open teaching example in Thompson Axiomata WebVOWL](https://webvowl.thompsonaxiomata.com/#brick-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/brick/) · [Publisher resource](https://brickschema.org/)
+[Explore Brick in WebVOWL](https://webvowl.thompsonaxiomata.com/#brick-official) · [Teaching example in WebVOWL](https://webvowl.thompsonaxiomata.com/#brick-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/brick/) · [Publisher resource](https://brickschema.org/)
+
+1.5.0 · 2026-10-29 · Brick Consortium. Standard Brick.ttl release without separate third-party imports. [Publisher source](https://github.com/BrickSchema/Brick/releases/download/v1.5.0/Brick.ttl)
 
 Follow the air supply from equipment to a terminal unit and distinguish the sensor points used for monitoring.
 
