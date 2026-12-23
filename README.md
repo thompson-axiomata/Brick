@@ -1,3 +1,21 @@
+## Brick Schema · Independent study guide
+
+[Open teaching example in Thompson Axiomata WebVOWL](https://webvowl.thompsonaxiomata.com/#brick-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/brick/) · [Publisher resource](https://brickschema.org/)
+
+Follow the air supply from equipment to a terminal unit and distinguish the sensor points used for monitoring.
+
+```mermaid
+flowchart LR
+    A["Air handling unit"] -->|"feeds"| B["Terminal unit"]
+    B -->|"has point"| C["Temperature sensor"]
+```
+
+*Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
+
+This personal fork follows [BrickSchema/Brick](https://github.com/BrickSchema/Brick) at [`104c81a9aa`](https://github.com/BrickSchema/Brick/commit/104c81a9aaefaf2d5e5eff7ca5b6c218da35afe7). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+
+---
+
 # Brick
 
 [![Build Status](https://github.com/BrickSchema/Brick/workflows/Build/badge.svg)](https://github.com/BrickSchema/Brick/actions)
