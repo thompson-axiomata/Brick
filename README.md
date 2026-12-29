@@ -1,8 +1,22 @@
-## Brick Schema · Independent study guide
+## <img src="axiomata/mark.svg" width="26" alt="Thompson Axiomata logo"> Brick Schema · Independent study guide
 
 [Explore Brick in WebVOWL](https://webvowl.thompsonaxiomata.com/#brick-official) · [Teaching example in WebVOWL](https://webvowl.thompsonaxiomata.com/#brick-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/brick/) · [Publisher resource](https://brickschema.org/)
 
 1.5.0 · 2026-10-29 · Brick Consortium. Standard Brick.ttl release without separate third-party imports. [Publisher source](https://github.com/BrickSchema/Brick/releases/download/v1.5.0/Brick.ttl)
+
+<a href="axiomata/ontology-map.svg"><img src="axiomata/ontology-map.svg" alt="Brick Schema architecture: equipment, points, context"></a>
+
+**[Starter kit](axiomata/README.md)**: load it into Oxigraph and run sample queries.
+
+<p align="center"><a href="https://thompson-axiomata.github.io/Brick/"><img src="https://raw.githubusercontent.com/thompson-axiomata/Brick/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of Brick Schema, 32 of its best-connected classes"></a></p>
+
+| | |
+|---|---|
+| **Documentation** | [Term reference with embedded WebVOWL](https://thompson-axiomata.github.io/Brick/) · 1,558 classes, 105 properties |
+| **Persistent IRI** | <https://brickschema.org/schema/Brick> (publisher namespace) |
+| **Thompson Axiomata namespace** | <https://thompsonaxiomata.com/ns/brick> |
+| **Atlas record** | <https://thompsonaxiomata.com/atlas/record/brick/> |
+| **License** | [BSD-3-Clause (repository)](https://github.com/BrickSchema/Brick/blob/master/LICENSE) |
 
 Follow the air supply from equipment to a terminal unit and distinguish the sensor points used for monitoring.
 
@@ -14,7 +28,7 @@ flowchart LR
 
 *Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
 
-This Thompson Axiomata fork follows [BrickSchema/Brick](https://github.com/BrickSchema/Brick) at [`104c81a9aa`](https://github.com/BrickSchema/Brick/commit/104c81a9aaefaf2d5e5eff7ca5b6c218da35afe7). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+This Thompson Axiomata fork follows [BrickSchema/Brick](https://github.com/BrickSchema/Brick) at [`104c81a9aa`](https://github.com/BrickSchema/Brick/commit/104c81a9aaefaf2d5e5eff7ca5b6c218da35afe7). The diagram and links are independent additions by Brent Alexander Thompson, [Thompson Axiomata LLC](https://thompsonaxiomata.com/). [Explore the Atlas](https://thompsonaxiomata.com/atlas/).
 
 ---
 
