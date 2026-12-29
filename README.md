@@ -14,7 +14,7 @@ flowchart LR
 
 *Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
 
-This personal fork follows [BrickSchema/Brick](https://github.com/BrickSchema/Brick) at [`104c81a9aa`](https://github.com/BrickSchema/Brick/commit/104c81a9aaefaf2d5e5eff7ca5b6c218da35afe7). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+This Thompson Axiomata fork follows [BrickSchema/Brick](https://github.com/BrickSchema/Brick) at [`104c81a9aa`](https://github.com/BrickSchema/Brick/commit/104c81a9aaefaf2d5e5eff7ca5b6c218da35afe7). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
 
 ---
 
