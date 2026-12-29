@@ -8,6 +8,16 @@
 
 **[Starter kit](axiomata/README.md)**: load it into Oxigraph and run sample queries.
 
+<p align="center"><a href="https://thompson-axiomata.github.io/Brick/"><img src="https://raw.githubusercontent.com/thompson-axiomata/Brick/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of Brick Schema, 32 of its best-connected classes"></a></p>
+
+| | |
+|---|---|
+| **Documentation** | [Term reference with embedded WebVOWL](https://thompson-axiomata.github.io/Brick/) · 1,558 classes, 105 properties |
+| **Persistent IRI** | <https://brickschema.org/schema/Brick> (publisher namespace) |
+| **Thompson Axiomata namespace** | <https://thompsonaxiomata.com/ns/brick> |
+| **Atlas record** | <https://thompsonaxiomata.com/atlas/record/brick/> |
+| **License** | [BSD-3-Clause (repository)](https://github.com/BrickSchema/Brick/blob/master/LICENSE) |
+
 Follow the air supply from equipment to a terminal unit and distinguish the sensor points used for monitoring.
 
 ```mermaid
