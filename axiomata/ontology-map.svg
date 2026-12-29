@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1758 958" role="img" aria-labelledby="t d" font-family="Roboto, Segoe UI, Helvetica, Arial, sans-serif">
+<!-- Thompson Axiomata LLC — Brent Alexander Thompson -->
+<title id="t">Brick Schema architecture</title>
+<desc id="d">Equipment: HVAC equipment, Electrical equipment, Other equipment, Systems and collections; Points: Sensor, Setpoint, Command, Status, Alarm; Context: Spaces, Events, Information, Agents</desc>
+<defs><marker id="s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#0c2946"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#b45f2a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="46" y="66" font-size="34" font-weight="700" fill="#0c2946">Brick Schema</text>
+<text x="46" y="98" font-size="17" fill="#4c5d69">Equipment, points and places in buildings</text>
+<text x="46" y="126" font-size="14" fill="#008881" font-weight="700">1,545 classes · 205 properties</text>
+<g transform="translate(1648.0 36)"><path fill="#008881" d="M32 5 2 56.96 32 39.64Z"/><path fill="#0c2946" d="M32 5 62 56.96 32 39.64Z"/><path fill="#23617a" d="M2 56.96 62 56.96 32 39.64Z"/></g>
+<rect x="24" y="176.0" width="1710.0" height="152.0" rx="16" fill="#e8edf3"/><rect x="24" y="176.0" width="6" height="152.0" rx="3" fill="#0c2946"/>
+<text x="46.0" y="210.0" font-size="18" fill="#0c2946" font-weight="700">Equipment</text>
+<text x="46.0" y="233.0" font-size="13" fill="#4c5d69" font-weight="400">Machines and devices</text>
+<rect x="24" y="434.0" width="1710.0" height="152.0" rx="16" fill="#e6f0f4"/><rect x="24" y="434.0" width="6" height="152.0" rx="3" fill="#23617a"/>
+<text x="46.0" y="468.0" font-size="18" fill="#23617a" font-weight="700">Points</text>
+<text x="46.0" y="491.0" font-size="13" fill="#4c5d69" font-weight="400">Data that equipment</text>
+<text x="46.0" y="509.0" font-size="13" fill="#4c5d69" font-weight="400">produces or accepts</text>
+<rect x="24" y="692.0" width="1710.0" height="152.0" rx="16" fill="#e2f3f1"/><rect x="24" y="692.0" width="6" height="152.0" rx="3" fill="#008881"/>
+<text x="46.0" y="726.0" font-size="18" fill="#008881" font-weight="700">Context</text>
+<text x="46.0" y="749.0" font-size="13" fill="#4c5d69" font-weight="400">Where equipment sits and</text>
+<text x="46.0" y="767.0" font-size="13" fill="#4c5d69" font-weight="400">who is involved</text>
+<path d="M791.0 308.0L791.0 328.2Q791.0 337.2 800.0 337.2L1130.0 337.2Q1139.0 337.2 1139.0 328.2L1139.0 308.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M443.0 308.0L443.0 328.2Q443.0 337.2 452.0 337.2L1130.0 337.2Q1139.0 337.2 1139.0 328.2L1139.0 308.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M400.0 566.0L400.0 586.2Q400.0 595.2 409.0 595.2L424.0 595.2Q433.0 595.2 433.0 604.2L433.0 712.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M400.0 566.0L400.0 586.2Q400.0 595.2 409.0 595.2L424.0 595.2Q433.0 595.2 433.0 604.2L433.0 712.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1531.0 712.0L1531.0 662.6Q1531.0 653.6 1522.0 653.6L1210.0 653.6Q1201.0 653.6 1201.0 662.6L1201.0 712.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1531.0 712.0L1531.0 662.6Q1531.0 653.6 1522.0 653.6L1210.0 653.6Q1201.0 653.6 1201.0 662.6L1201.0 712.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1175.0 308.0L1175.0 386.6Q1175.0 395.6 1184.0 395.6L1532.0 395.6Q1541.0 395.6 1541.0 386.6L1541.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1175.0 308.0L1175.0 386.6Q1175.0 395.6 1184.0 395.6L1532.0 395.6Q1541.0 395.6 1541.0 386.6L1541.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1577.0 308.0L1577.0 328.2Q1577.0 337.2 1568.0 337.2L1445.0 337.2Q1436.0 337.2 1436.0 346.2L1436.0 615.4Q1436.0 624.4 1445.0 624.4L1594.0 624.4Q1603.0 624.4 1603.0 633.4L1603.0 712.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1577.0 308.0L1577.0 328.2Q1577.0 337.2 1568.0 337.2L1445.0 337.2Q1436.0 337.2 1436.0 346.2L1436.0 615.4Q1436.0 624.4 1445.0 624.4L1594.0 624.4Q1603.0 624.4 1603.0 633.4L1603.0 712.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1495.0 712.0L1495.0 691.8Q1495.0 682.8 1486.0 682.8L862.0 682.8Q853.0 682.8 853.0 691.8L853.0 712.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1495.0 712.0L1495.0 691.8Q1495.0 682.8 1486.0 682.8L862.0 682.8Q853.0 682.8 853.0 691.8L853.0 712.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1211.0 308.0L1211.0 357.4Q1211.0 366.4 1220.0 366.4L1438.0 366.4Q1447.0 366.4 1447.0 375.4L1447.0 586.2Q1447.0 595.2 1456.0 595.2L1558.0 595.2Q1567.0 595.2 1567.0 604.2L1567.0 712.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1211.0 308.0L1211.0 357.4Q1211.0 366.4 1220.0 366.4L1438.0 366.4Q1447.0 366.4 1447.0 375.4L1447.0 586.2Q1447.0 595.2 1456.0 595.2L1558.0 595.2Q1567.0 595.2 1567.0 604.2L1567.0 712.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1165.0 712.0L1165.0 604.2Q1165.0 595.2 1156.0 595.2L826.0 595.2Q817.0 595.2 817.0 604.2L817.0 712.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1165.0 712.0L1165.0 604.2Q1165.0 595.2 1156.0 595.2L826.0 595.2Q817.0 595.2 817.0 604.2L817.0 712.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M469.0 712.0L469.0 633.4Q469.0 624.4 478.0 624.4L772.0 624.4Q781.0 624.4 781.0 633.4L781.0 712.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M469.0 712.0L469.0 633.4Q469.0 624.4 478.0 624.4L772.0 624.4Q781.0 624.4 781.0 633.4L781.0 712.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M827.0 308.0L827.0 415.8Q827.0 424.8 836.0 424.8L1496.0 424.8Q1505.0 424.8 1505.0 415.8L1505.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M827.0 308.0L827.0 415.8Q827.0 424.8 836.0 424.8L1496.0 424.8Q1505.0 424.8 1505.0 415.8L1505.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<rect x="353.3" y="584.2" width="126.4" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="416.5" y="599.7" font-size="13" fill="#8a4315" text-anchor="middle">Last known value</text>
+<rect x="1344.2" y="642.6" width="43.6" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1366.0" y="658.1" font-size="13" fill="#8a4315" text-anchor="middle">area</text>
+<rect x="1322.4" y="384.6" width="71.2" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1358.0" y="400.1" font-size="13" fill="#8a4315" text-anchor="middle">includes</text>
+<rect x="1483.9" y="613.4" width="71.2" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1519.5" y="628.9" font-size="13" fill="#8a4315" text-anchor="middle">includes</text>
+<rect x="1141.8" y="671.8" width="64.3" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1174.0" y="687.3" font-size="13" fill="#8a4315" text-anchor="middle">ownedBy</text>
+<rect x="1303.8" y="355.4" width="50.5" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1329.0" y="370.9" font-size="13" fill="#8a4315" text-anchor="middle">Feeds</text>
+<rect x="955.4" y="584.2" width="71.2" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="991.0" y="599.7" font-size="13" fill="#8a4315" text-anchor="middle">closedBy</text>
+<rect x="596.3" y="613.4" width="57.4" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="625.0" y="628.9" font-size="13" fill="#8a4315" text-anchor="middle">leasee</text>
+<rect x="1130.4" y="413.8" width="71.2" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1166.0" y="429.3" font-size="13" fill="#8a4315" text-anchor="middle">includes</text>
+<rect x="691.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M691.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="703.0" y="219.0" font-size="15" fill="#fff" font-weight="700">HVAC equipment</text>
+<text x="915.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">182</text>
+<text x="703.0" y="250.0" font-size="13.5" fill="#19242d" >Terminal Unit</text>
+<text x="703.0" y="271.0" font-size="13.5" fill="#19242d" >Heat Exchanger</text>
+<text x="703.0" y="292.0" font-size="13.5" fill="#19242d" >Fan</text>
+<rect x="325.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M325.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="337.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Electrical equipment</text>
+<text x="549.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">23</text>
+<text x="337.0" y="250.0" font-size="13.5" fill="#19242d" >Switchgear</text>
+<text x="337.0" y="271.0" font-size="13.5" fill="#19242d" >Electric Vehicle Charging Station</text>
+<text x="337.0" y="292.0" font-size="13.5" fill="#19242d" >Electric Vehicle Charging Port</text>
+<rect x="1057.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M1057.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="1069.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Other equipment</text>
+<text x="1281.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">138</text>
+<text x="1069.0" y="250.0" font-size="13.5" fill="#19242d" >ICT Equipment</text>
+<text x="1069.0" y="271.0" font-size="13.5" fill="#19242d" >Lighting Equipment</text>
+<text x="1069.0" y="292.0" font-size="13.5" fill="#19242d" >Valve</text>
+<rect x="1423.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M1423.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="1435.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Systems and collections</text>
+<text x="1647.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">54</text>
+<text x="1435.0" y="250.0" font-size="13.5" fill="#19242d" >Collection</text>
+<text x="1435.0" y="271.0" font-size="13.5" fill="#19242d" >Campus</text>
+<text x="1435.0" y="292.0" font-size="13.5" fill="#19242d" >Premises</text>
+<rect x="282.0" y="454.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M282.0 464.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="294.0" y="477.0" font-size="15" fill="#fff" font-weight="700">Sensor</text>
+<text x="506.0" y="477.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">272</text>
+<text x="294.0" y="508.0" font-size="13.5" fill="#19242d" >Temperature Sensor</text>
+<text x="294.0" y="529.0" font-size="13.5" fill="#19242d" >Pressure Sensor</text>
+<text x="294.0" y="550.0" font-size="13.5" fill="#19242d" >Flow Sensor</text>
+<rect x="578.0" y="454.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M578.0 464.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="590.0" y="477.0" font-size="15" fill="#fff" font-weight="700">Setpoint</text>
+<text x="802.0" y="477.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">242</text>
+<text x="590.0" y="508.0" font-size="13.5" fill="#19242d" >Temperature Setpoint</text>
+<text x="590.0" y="529.0" font-size="13.5" fill="#19242d" >Flow Setpoint</text>
+<text x="590.0" y="550.0" font-size="13.5" fill="#19242d" >Differential Setpoint</text>
+<rect x="874.0" y="454.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M874.0 464.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="886.0" y="477.0" font-size="15" fill="#fff" font-weight="700">Command</text>
+<text x="1098.0" y="477.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">73</text>
+<text x="886.0" y="508.0" font-size="13.5" fill="#19242d" >Enable Command</text>
+<text x="886.0" y="529.0" font-size="13.5" fill="#19242d" >On Off Command</text>
+<text x="886.0" y="550.0" font-size="13.5" fill="#19242d" >Load Shed Command</text>
+<rect x="1466.0" y="454.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M1466.0 464.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="1478.0" y="477.0" font-size="15" fill="#fff" font-weight="700">Status</text>
+<text x="1690.0" y="477.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">88</text>
+<text x="1478.0" y="508.0" font-size="13.5" fill="#19242d" >Off Status</text>
+<text x="1478.0" y="529.0" font-size="13.5" fill="#19242d" >On Status</text>
+<text x="1478.0" y="550.0" font-size="13.5" fill="#19242d" >Mode Status</text>
+<rect x="1170.0" y="454.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M1170.0 464.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="1182.0" y="477.0" font-size="15" fill="#fff" font-weight="700">Alarm</text>
+<text x="1394.0" y="477.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">67</text>
+<text x="1182.0" y="508.0" font-size="13.5" fill="#19242d" >Air Alarm</text>
+<text x="1182.0" y="529.0" font-size="13.5" fill="#19242d" >Temperature Alarm</text>
+<text x="1182.0" y="550.0" font-size="13.5" fill="#19242d" >Water Alarm</text>
+<rect x="1423.0" y="712.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M1423.0 722.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="1435.0" y="735.0" font-size="15" fill="#fff" font-weight="700">Spaces</text>
+<text x="1647.0" y="735.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">118</text>
+<text x="1435.0" y="766.0" font-size="13.5" fill="#19242d" >Architecture</text>
+<text x="1435.0" y="787.0" font-size="13.5" fill="#19242d" >Region</text>
+<rect x="325.0" y="712.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M325.0 722.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="337.0" y="735.0" font-size="15" fill="#fff" font-weight="700">Events</text>
+<text x="549.0" y="735.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">48</text>
+<text x="337.0" y="766.0" font-size="13.5" fill="#19242d" >Point event</text>
+<text x="337.0" y="787.0" font-size="13.5" fill="#19242d" >Lease</text>
+<text x="337.0" y="808.0" font-size="13.5" fill="#19242d" >Elevator trip</text>
+<rect x="1057.0" y="712.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M1057.0 722.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="1069.0" y="735.0" font-size="15" fill="#fff" font-weight="700">Information</text>
+<text x="1281.0" y="735.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">19</text>
+<text x="1069.0" y="766.0" font-size="13.5" fill="#19242d" >Service object</text>
+<text x="1069.0" y="787.0" font-size="13.5" fill="#19242d" >Document</text>
+<text x="1069.0" y="808.0" font-size="13.5" fill="#19242d" >Geometry</text>
+<rect x="691.0" y="712.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M691.0 722.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="703.0" y="735.0" font-size="15" fill="#fff" font-weight="700">Agents</text>
+<text x="915.0" y="735.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">5</text>
+<text x="703.0" y="766.0" font-size="13.5" fill="#19242d" >Organization</text>
+<text x="703.0" y="787.0" font-size="13.5" fill="#19242d" >Person</text>
+<text x="46.0" y="882.0" font-size="13" fill="#19242d" font-weight="700">How to read it</text>
+<path d="M156 878.0h44" stroke="#0c2946" stroke-width="2" marker-end="url(#s)"/>
+<text x="210.0" y="882.0" font-size="13" fill="#4c5d69" >specializes</text>
+<path d="M298 878.0h44" stroke="#b45f2a" stroke-dasharray="7 4" stroke-width="2" marker-end="url(#r)"/>
+<text x="352.0" y="882.0" font-size="13" fill="#4c5d69" >strongest relations between modules</text>
+<text x="588.0" y="882.0" font-size="13" fill="#4c5d69" >Numbers count classes. Names are the main classes or attributes inside.</text>
+<path d="M24 902.0h1710.0" stroke="#dce3eb"/>
+<text x="46.0" y="930.0" font-size="13" fill="#4c5d69" >Source: Brick 1.5.0</text>
+<text x="1712.0" y="930.0" font-size="13" fill="#4c5d69" text-anchor="end">Figure by Brent Alexander Thompson · Thompson Axiomata LLC · thompsonaxiomata.com/atlas</text>
+</svg>

@@ -1,8 +1,12 @@
-## Brick Schema · Independent study guide
+## <img src="axiomata/mark.svg" width="26" alt="Thompson Axiomata logo"> Brick Schema · Independent study guide
 
 [Explore Brick in WebVOWL](https://webvowl.thompsonaxiomata.com/#brick-official) · [Teaching example in WebVOWL](https://webvowl.thompsonaxiomata.com/#brick-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/brick/) · [Publisher resource](https://brickschema.org/)
 
 1.5.0 · 2026-10-29 · Brick Consortium. Standard Brick.ttl release without separate third-party imports. [Publisher source](https://github.com/BrickSchema/Brick/releases/download/v1.5.0/Brick.ttl)
+
+<a href="axiomata/ontology-map.svg"><img src="axiomata/ontology-map.svg" alt="Brick Schema architecture: equipment, points, context"></a>
+
+**[Starter kit](axiomata/README.md)**: load it into Oxigraph and run sample queries.
 
 Follow the air supply from equipment to a terminal unit and distinguish the sensor points used for monitoring.
 
@@ -14,7 +18,7 @@ flowchart LR
 
 *Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
 
-This Thompson Axiomata fork follows [BrickSchema/Brick](https://github.com/BrickSchema/Brick) at [`104c81a9aa`](https://github.com/BrickSchema/Brick/commit/104c81a9aaefaf2d5e5eff7ca5b6c218da35afe7). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+This Thompson Axiomata fork follows [BrickSchema/Brick](https://github.com/BrickSchema/Brick) at [`104c81a9aa`](https://github.com/BrickSchema/Brick/commit/104c81a9aaefaf2d5e5eff7ca5b6c218da35afe7). The diagram and links are independent additions by Brent Alexander Thompson, [Thompson Axiomata LLC](https://thompsonaxiomata.com/). [Explore the Atlas](https://thompsonaxiomata.com/atlas/).
 
 ---
 
